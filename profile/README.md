@@ -22,7 +22,8 @@ Community work stays scoped, technical, and voluntary, with read-only data or is
 
 ## Official Pages & Public Briefs
 
-- [Home — crewbravo.com](https://crewbravo.com/): Engineering background, building automation focus, and company overview.
+- [Home — crewbravo.com](https://crewbravo.com/): Software engineering for construction and building management.
+- [Engineering](https://crewbravo.com/engineering/): Equipment record reconciliation, software integration, building data, and diagnostics.
 - [Building Automation & BMS Review](https://crewbravo.com/building-automation/): Proposed review scope, five required inputs, illustrative synthetic findings example (`REQ-01`–`REQ-03`), and commissioning exclusions.
 - [Collaboration](https://crewbravo.com/collaboration/): Engagement models, review responsibilities, and scope boundaries.
 - [Contact](https://crewbravo.com/contact/): Start with a short description of your project or community proposal (no credentials or sensitive exports).
