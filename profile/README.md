@@ -32,5 +32,5 @@ Community work stays scoped, technical, and voluntary, with read-only data or is
 
 - **Legal form:** Trade name of a Polish sole proprietorship (JDG), operating from Wrocław, Poland — working with teams in the Netherlands and the EU.
 - **Website:** https://crewbravo.com/
-- **LinkedIn:** https://www.linkedin.com/company/100373431/
+- **LinkedIn:** https://www.linkedin.com/company/crewbravo/
 - **Contact:** info@crewbravo.com
